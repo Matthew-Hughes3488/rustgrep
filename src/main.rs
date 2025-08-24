@@ -14,7 +14,7 @@ fn main() {
 
 }
 
-fn find_and_print(content: &String, args : &Args){
+fn find_and_print(content: &str, args : &Args){
     for (i, line) in content.lines().enumerate(){
         let found = if args.ignore_case {
             line.to_lowercase().contains(&args.match_string)
@@ -30,21 +30,34 @@ fn find_and_print(content: &String, args : &Args){
 
 fn extract_args(args: Vec<String>) -> Args {
     let mut ignore_case = false;
-    let mut file_path: String = String::from("");
+    let mut file_path: String = String::new();
     let mut match_string: String = String::from(args.last().expect("Missing match string"));
-    
-    for (i,line) in args.iter().enumerate(){
-        if line == "-i"{
-            ignore_case = true;
-            continue;
-        }
-        if line == "-f"{
-            file_path = String::from(&args[i+1]);
+
+    let mut i = 0;
+    while i < args.len() {
+        match args[i].as_str() {
+            "-i" => {
+                ignore_case = true;
+                i+=1;
+            }
+            "-f" => {
+                if let Some(f) = args.get(i +1){
+                    file_path = f.clone();
+                    i+=2;
+                } else {
+                    panic!("Required to enter file name");
+                }
+            }
+            _ => i += 1
         }
     }
 
     if ignore_case{
        match_string = match_string.to_lowercase();
+    }
+
+    if file_path.is_empty(){
+        panic!("Require to enter a file name");
     }
 
     Args { ignore_case, file_path, match_string }
