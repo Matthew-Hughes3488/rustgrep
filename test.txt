@@ -1,11 +1,306 @@
-Hello, world!
-This is a test file.
-The quick brown fox jumps over the lazy dog.
-Another line with the word test.
-TEST in uppercase.
-test in lowercase.
-A line with special characters: !@#$%^&*()_+
-An empty line follows:
+# Large Test File for Rust Grep Performance Testing
+# Generated for learning Rust CLI development
 
-End of file.
-test test test
+Hello, world!
+This is a comprehensive test file for your Rust grep implementation.
+The quick brown fox jumps over the lazy dog.
+Another line with the word test in it.
+TEST in uppercase letters.
+test in lowercase letters.
+Test with mixed case letters.
+A line with special characters: !@#$%^&*()_+-=[]{}|;:',.<>/?
+
+# Testing different patterns and edge cases
+pattern_to_find_123
+another_pattern_456
+UPPERCASE_PATTERN_789
+lowercase_pattern_abc
+MiXeD_cAsE_pAtTeRn_xyz
+
+# Numbers and digits
+12345 contains numbers
+Line with number 67890
+Mixed text with 13579 in middle
+Only digits: 24681
+
+# Whitespace testing
+Line with trailing spaces    
+    Line with leading spaces
+Line	with	tabs	between	words
+Multiple     spaces     between     words
+
+# Empty lines for testing
+
+Another empty line above and below
+
+# Special characters and symbols
+Email addresses: user@example.com, admin@test.org
+URLs: https://www.example.com, http://localhost:8080
+File paths: /usr/local/bin, C:\Windows\System32, ../relative/path
+IP addresses: 192.168.1.1, 10.0.0.1, 127.0.0.1
+
+# Programming code snippets for pattern matching
+fn main() {
+    println!("Hello, Rust!");
+}
+
+class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, Java!");
+    }
+}
+
+def hello_python():
+    print("Hello, Python!")
+
+# Log file simulation
+[2024-08-24 10:30:15] INFO: Application started successfully
+[2024-08-24 10:30:16] DEBUG: Loading configuration file
+[2024-08-24 10:30:17] WARN: Configuration key 'debug_mode' not found, using default
+[2024-08-24 10:30:18] ERROR: Failed to connect to database
+[2024-08-24 10:30:19] INFO: Retrying database connection
+[2024-08-24 10:30:20] INFO: Database connection established
+
+# JSON-like data
+{"name": "John Doe", "age": 30, "city": "New York"}
+{"name": "Jane Smith", "age": 25, "city": "Los Angeles"}
+{"name": "Bob Johnson", "age": 35, "city": "Chicago"}
+
+# CSV-like data
+Name,Age,City,Country
+Alice,28,London,UK
+Charlie,32,Paris,France
+David,29,Berlin,Germany
+
+# Performance testing section - repetitive content
+Performance test line 1
+Performance test line 2
+Performance test line 3
+Performance test line 4
+Performance test line 5
+Performance test line 6
+Performance test line 7
+Performance test line 8
+Performance test line 9
+Performance test line 10
+
+# Large block of Lorem Ipsum for performance testing
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.
+Nisi ut aliquip ex ea commodo consequat duis aute irure dolor.
+In reprehenderit in voluptate velit esse cillum dolore eu fugiat.
+Excepteur sint occaecat cupidatat non proident sunt in culpa.
+Qui officia deserunt mollit anim id est laborum sed ut perspiciatis.
+Unde omnis iste natus error sit voluptatem accusantium doloremque.
+Laudantium totam rem aperiam eaque ipsa quae ab illo inventore.
+Veritatis et quasi architecto beatae vitae dicta sunt explicabo.
+
+# Repeated patterns for frequency testing
+The word "error" appears in this error message
+This line contains an error as well
+No errors here, just a normal line
+Another error occurred in the system
+Error handling is important in programming
+The error log shows multiple error entries
+
+# Case sensitivity testing
+CaseSensitive
+casesensitive  
+CASESENSITIVE
+CaSeSenSiTiVe
+
+# Unicode and special characters
+Café, naïve, résumé
+こんにちは (Japanese: Hello)
+Привет (Russian: Hello)
+¡Hola! ¿Cómo estás? (Spanish)
+€100, £50, $75, ¥1000
+
+# File extensions and formats
+document.txt
+script.py
+webpage.html
+stylesheet.css
+program.js
+configuration.json
+data.xml
+archive.zip
+
+# Network and system information
+Process ID: 1234, Status: Running
+Memory usage: 256MB, CPU: 15%
+Network interface: eth0, IP: 192.168.1.100
+Disk usage: 75% of 500GB total
+
+# More performance content - 1000 numbered lines
+Line 1: The quick brown fox jumps over the lazy dog
+Line 2: The quick brown fox jumps over the lazy dog
+Line 3: The quick brown fox jumps over the lazy dog
+Line 4: The quick brown fox jumps over the lazy dog
+Line 5: The quick brown fox jumps over the lazy dog
+Line 6: The quick brown fox jumps over the lazy dog
+Line 7: The quick brown fox jumps over the lazy dog
+Line 8: The quick brown fox jumps over the lazy dog
+Line 9: The quick brown fox jumps over the lazy dog
+Line 10: The quick brown fox jumps over the lazy dog
+Line 11: Pack my box with five dozen liquor jugs
+Line 12: Pack my box with five dozen liquor jugs
+Line 13: Pack my box with five dozen liquor jugs
+Line 14: Pack my box with five dozen liquor jugs
+Line 15: Pack my box with five dozen liquor jugs
+Line 16: How vexingly quick daft zebras jump
+Line 17: How vexingly quick daft zebras jump
+Line 18: How vexingly quick daft zebras jump
+Line 19: How vexingly quick daft zebras jump
+Line 20: How vexingly quick daft zebras jump
+Line 21: Waltz, bad nymph, for quick jigs vex
+Line 22: Waltz, bad nymph, for quick jigs vex
+Line 23: Waltz, bad nymph, for quick jigs vex
+Line 24: Waltz, bad nymph, for quick jigs vex
+Line 25: Waltz, bad nymph, for quick jigs vex
+Line 26: Sphinx of black quartz, judge my vow
+Line 27: Sphinx of black quartz, judge my vow
+Line 28: Sphinx of black quartz, judge my vow
+Line 29: Sphinx of black quartz, judge my vow
+Line 30: Sphinx of black quartz, judge my vow
+Line 31: Two driven jocks help fax my big quiz
+Line 32: Two driven jocks help fax my big quiz
+Line 33: Two driven jocks help fax my big quiz
+Line 34: Two driven jocks help fax my big quiz
+Line 35: Two driven jocks help fax my big quiz
+Line 36: Five quacking zephyrs jolt my wax bed
+Line 37: Five quacking zephyrs jolt my wax bed
+Line 38: Five quacking zephyrs jolt my wax bed
+Line 39: Five quacking zephyrs jolt my wax bed
+Line 40: Five quacking zephyrs jolt my wax bed
+Line 41: The five boxing wizards jump quickly
+Line 42: The five boxing wizards jump quickly
+Line 43: The five boxing wizards jump quickly
+Line 44: The five boxing wizards jump quickly
+Line 45: The five boxing wizards jump quickly
+Line 46: Jackdaws love my big sphinx of quartz
+Line 47: Jackdaws love my big sphinx of quartz
+Line 48: Jackdaws love my big sphinx of quartz
+Line 49: Jackdaws love my big sphinx of quartz
+Line 50: Jackdaws love my big sphinx of quartz
+
+# Continue with more repetitive content for stress testing
+Data entry 51: Performance monitoring active
+Data entry 52: Performance monitoring active
+Data entry 53: Performance monitoring active
+Data entry 54: Performance monitoring active
+Data entry 55: Performance monitoring active
+Data entry 56: System resources within normal range
+Data entry 57: System resources within normal range
+Data entry 58: System resources within normal range
+Data entry 59: System resources within normal range
+Data entry 60: System resources within normal range
+Data entry 61: Background processes running smoothly
+Data entry 62: Background processes running smoothly
+Data entry 63: Background processes running smoothly
+Data entry 64: Background processes running smoothly
+Data entry 65: Background processes running smoothly
+Data entry 66: Network connectivity established
+Data entry 67: Network connectivity established
+Data entry 68: Network connectivity established
+Data entry 69: Network connectivity established
+Data entry 70: Network connectivity established
+Data entry 71: Security protocols enabled
+Data entry 72: Security protocols enabled
+Data entry 73: Security protocols enabled
+Data entry 74: Security protocols enabled
+Data entry 75: Security protocols enabled
+Data entry 76: Backup procedures initiated
+Data entry 77: Backup procedures initiated
+Data entry 78: Backup procedures initiated
+Data entry 79: Backup procedures initiated
+Data entry 80: Backup procedures initiated
+Data entry 81: User authentication verified
+Data entry 82: User authentication verified
+Data entry 83: User authentication verified
+Data entry 84: User authentication verified
+Data entry 85: User authentication verified
+Data entry 86: Database transactions committed
+Data entry 87: Database transactions committed
+Data entry 88: Database transactions committed
+Data entry 89: Database transactions committed
+Data entry 90: Database transactions committed
+Data entry 91: Cache memory optimized
+Data entry 92: Cache memory optimized
+Data entry 93: Cache memory optimized
+Data entry 94: Cache memory optimized
+Data entry 95: Cache memory optimized
+Data entry 96: Service endpoints responding
+Data entry 97: Service endpoints responding
+Data entry 98: Service endpoints responding
+Data entry 99: Service endpoints responding
+Data entry 100: Service endpoints responding
+
+# Large text block for comprehensive testing
+This is a large paragraph of text that contains multiple sentences and various patterns that can be searched for using grep-like functionality. The paragraph includes different words, phrases, numbers like 42 and 314159, special characters such as @#$%, and various formatting elements. It also contains repeated words like 'the' and 'and' that appear multiple times throughout the text. This makes it useful for testing word boundary matching, case-insensitive searches, and pattern frequency analysis. The text also includes technical terms like 'algorithm', 'database', 'performance', 'optimization', and 'implementation' that are common in software development contexts.
+
+Another large paragraph follows with different content and patterns. This section focuses on testing edge cases and boundary conditions. It includes text with numbers at the beginning like 123abc, in the middle like abc123def, and at the end like xyz789. There are also lines with only special characters like @@@@@@, mixed alphanumeric strings like a1b2c3d4e5, and various punctuation combinations. The goal is to provide comprehensive test coverage for different regular expression patterns and search scenarios.
+
+# Simulated log entries with timestamps
+2024-08-24T09:00:01.123Z [INFO] Application startup sequence initiated
+2024-08-24T09:00:02.456Z [DEBUG] Loading configuration from config.yml
+2024-08-24T09:00:03.789Z [INFO] Database connection pool created with 10 connections
+2024-08-24T09:00:04.012Z [WARN] Deprecated API endpoint /v1/users still being used
+2024-08-24T09:00:05.345Z [ERROR] Failed to authenticate user: invalid_token_error
+2024-08-24T09:00:06.678Z [INFO] Retry attempt 1 for user authentication
+2024-08-24T09:00:07.901Z [INFO] User authentication successful
+2024-08-24T09:00:08.234Z [DEBUG] Session created with ID: sess_1234567890abcdef
+2024-08-24T09:00:09.567Z [INFO] User dashboard loaded successfully
+2024-08-24T09:00:10.890Z [WARN] High memory usage detected: 85% of available RAM
+
+# More diverse content for comprehensive testing
+PATTERN_ALPHA_001
+PATTERN_BETA_002
+PATTERN_GAMMA_003
+PATTERN_DELTA_004
+PATTERN_EPSILON_005
+pattern_zeta_006
+pattern_eta_007
+pattern_theta_008
+pattern_iota_009
+pattern_kappa_010
+
+# File system paths and commands
+/usr/bin/grep -r "pattern" /home/user/documents/
+find /var/log -name "*.log" -type f
+ls -la /etc/nginx/sites-available/
+chmod 755 /home/user/scripts/backup.sh
+sudo systemctl restart apache2.service
+ps aux | grep -i "firefox"
+netstat -tulpn | grep :80
+df -h /dev/sda1
+
+# Programming language keywords and syntax
+public static void main
+private int calculateSum
+protected String userName
+if condition then action
+while loop continues
+for iterator in range
+try catch exception
+import module from library
+export default function
+const variable = value
+
+# More performance testing content
+Bulk data entry 101 with timestamp 2024-08-24
+Bulk data entry 102 with timestamp 2024-08-24
+Bulk data entry 103 with timestamp 2024-08-24
+Bulk data entry 104 with timestamp 2024-08-24
+Bulk data entry 105 with timestamp 2024-08-24
+Bulk data entry 106 with timestamp 2024-08-24
+Bulk data entry 107 with timestamp 2024-08-24
+Bulk data entry 108 with timestamp 2024-08-24
+Bulk data entry 109 with timestamp 2024-08-24
+Bulk data entry 110 with timestamp 2024-08-24
+
+# Final section with mixed content
+The end is near, but testing continues.
+Final patterns: FINAL_PATTERN_001, final_pattern_002, Final_Pattern_003
+Last line of the comprehensive test file.
