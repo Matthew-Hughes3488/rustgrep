@@ -9,9 +9,13 @@ struct Args {
 
 fn main() {
     let args : Args = extract_args(env::args().collect());
-    let contents = fs::read_to_string(args.file_path).expect("Could not find file");
-    
-    for (i, line) in contents.lines().enumerate(){
+    let contents = fs::read_to_string(&args.file_path).expect("Could not find file");
+    find_and_print(&contents, &args);
+
+}
+
+fn find_and_print(content: &String, args : &Args){
+    for (i, line) in content.lines().enumerate(){
         let found = if args.ignore_case {
             line.to_lowercase().contains(&args.match_string)
         } else {
@@ -22,11 +26,8 @@ fn main() {
             println!("{}: {}", i + 1, line);
         }
     }
-
 }
 
-// Function to extract and order the args, will return a struct of extracted args
-// chose to pass ownership of the arg vector as we dont need args once extracted so they can be dropped
 fn extract_args(args: Vec<String>) -> Args {
     let mut ignore_case = false;
     let mut file_name: String = String::from("");
