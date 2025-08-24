@@ -30,7 +30,7 @@ fn find_and_print(content: &String, args : &Args){
 
 fn extract_args(args: Vec<String>) -> Args {
     let mut ignore_case = false;
-    let mut file_name: String = String::from("");
+    let mut file_path: String = String::from("");
     let mut match_string: String = String::from(args.last().expect("Missing match string"));
     
     for (i,line) in args.iter().enumerate(){
@@ -39,7 +39,7 @@ fn extract_args(args: Vec<String>) -> Args {
             continue;
         }
         if line == "-f"{
-            file_name = String::from(&args[i+1]);
+            file_path = String::from(&args[i+1]);
         }
     }
 
@@ -47,5 +47,5 @@ fn extract_args(args: Vec<String>) -> Args {
        match_string = match_string.to_lowercase();
     }
 
-    Args { ignore_case: ignore_case, file_path: file_name, match_string: match_string }
+    Args { ignore_case, file_path, match_string }
 }
