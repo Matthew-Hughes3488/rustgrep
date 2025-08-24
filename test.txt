@@ -1,0 +1,11 @@
+Hello, world!
+This is a test file.
+The quick brown fox jumps over the lazy dog.
+Another line with the word test.
+TEST in uppercase.
+test in lowercase.
+A line with special characters: !@#$%^&*()_+
+An empty line follows:
+
+End of file.
+test test test
